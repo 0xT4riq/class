@@ -1,4 +1,4 @@
-# 🧱 Class Wall
+ 🧱 Class Wall
 
 Add your name card and appear on the live class website!
 
